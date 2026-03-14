@@ -15,5 +15,5 @@ target_include_directories(dshoidelib PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/includ
 
 if(${PROJECT_IS_TOP_LEVEL})
 	enable_testing()
-	add_subdirectory(tests)
+	add_subdirectory("tests")
 endif()
