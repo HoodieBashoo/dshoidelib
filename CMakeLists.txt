@@ -11,8 +11,7 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib/)
 
 project(DataStructures)
 
-option(testing_enabled "" ${PROJECT_IS_TOP_LEVEL})
-if(testing_enabled)
+if(${PROJECT_IS_TOP_LEVEL})
 	enable_testing()
 endif()
 
