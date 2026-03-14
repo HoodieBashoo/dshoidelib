@@ -4,11 +4,11 @@ namespace dsh
 {
 	class LinkedList
 	{
+	private:
+		int testVariable;
 	public:
 		LinkedList(int testInput) : testVariable(testInput) {};
 
 		void TestPrint();
-	private:
-		int testVariable;
 	};
 }
