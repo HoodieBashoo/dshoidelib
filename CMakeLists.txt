@@ -8,9 +8,9 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/lib/")
 
 
 project(DataStructures)
-add_library(dshoidelib "src/linkedlist.cpp")
-target_include_directories(dshoidelib PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include/")
-target_compile_definitions(dshoidelib PRIVATE "$<$<CONFIG:Debug>:DEBUG>")
+add_library(dshoidelib INTERFACE)
+target_include_directories(dshoidelib INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/include/")
+target_compile_definitions(dshoidelib INTERFACE "$<$<CONFIG:Debug>:DEBUG>")
 
 
 if(${PROJECT_IS_TOP_LEVEL})
