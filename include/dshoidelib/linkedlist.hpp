@@ -12,9 +12,9 @@ namespace dsh
 		struct Node
 		{
 			std::shared_ptr<T> data;
-			std::unique_ptr<Node> nextNode;
+			std::shared_ptr<Node> nextNode;
 
-			Node(std::shared_ptr<T> data_, std::unique_ptr<Node> nextNode_) :
+			Node(std::shared_ptr<T> data_, std::shared_ptr<Node> nextNode_) :
 				data(data_), nextNode(nextNode_) {}
 		};
 		std::shared_ptr<Node> firstNode;
@@ -59,7 +59,7 @@ namespace dsh
 			{
 				node = node->nextNode;
 			}
-			return node;
+			return std::const_pointer_cast<T>(node->data);
 		}
 
 		void Add(std::shared_ptr<T> newData) {}
